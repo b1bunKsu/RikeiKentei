@@ -1,5 +1,5 @@
 class StandardMode extends BaseGameMode {
-    get name() { return 'スタンダード'; }
+    get name() { return '理系検定'; }
     get background() { return 'assets/images/background.jpg'; }
     nationalRecord = null;
 

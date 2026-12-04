@@ -31,7 +31,7 @@ class TitleView {
 
       <!-- 自己ベスト表示 -->
       <div class="title-best-score">
-        <span class="title-best-label">スタンダードのベストスコア</span>
+        <span class="title-best-label">理系検定のベストスコア</span>
       </div>
       <div class="title-best-score">
         <span class="title-best-value">${bestScore}</span>
