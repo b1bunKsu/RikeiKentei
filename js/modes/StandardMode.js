@@ -32,7 +32,7 @@ class StandardMode extends BaseGameMode {
 
     onResult(abandoned) {
         const score = state.score;
-        const key = 'quizgame_web_best_STANDARD';
+        const key = 'rikeikentei_web_best_STANDARD';
         let previousBest = 0;
         try { previousBest = Number(localStorage.getItem(key)) || 0; }
         catch (e) { console.warn(e); }

@@ -1,7 +1,7 @@
 
 // Phase 11: answer feedback timing and screen transitions.
 
-const BASE = 'https://raw.githubusercontent.com/b1bunKsu/QuizQuestions/main/questions/';
+const BASE = 'https://raw.githubusercontent.com/b1bunKsu/RikeiQuestion/main/questions/';
 
 const gameExtension = globalThis.QuizGameExtension ?? {};
 
@@ -155,7 +155,7 @@ function bind(actions) {
 }
 
 const FILES = [
-  'choices.json',
+  'choice.json',
   'ox.json',
   'multiple_choice.json',
   'one_way.json',
@@ -178,7 +178,7 @@ const FILES = [
 function readSettings() {
   try {
     const x = JSON.parse(
-      localStorage.getItem('quizgame_web_settings') || '{}'
+      localStorage.getItem('rikeikentei_web_settings') || '{}'
     );
 
     state.qwerty = Boolean(x.qwerty);
@@ -199,7 +199,7 @@ function readSettings() {
 function saveSettings() {
   try {
     localStorage.setItem(
-      'quizgame_web_settings',
+      'rikeikentei_web_settings',
       JSON.stringify({
         qwerty: state.qwerty,
         masterVolume: state.masterVolume,
@@ -225,7 +225,7 @@ function title(message = '') {
 
   try {
     bestScore = Number(
-      localStorage.getItem('quizgame_web_best_STANDARD')
+      localStorage.getItem('rikeikentei_web_best_STANDARD')
     ) || 0;
   } catch (e) {
     console.warn(e);

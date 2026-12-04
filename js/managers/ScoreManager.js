@@ -26,7 +26,7 @@ class ScoreManager {
     try {
 
       bestScore = Number(
-        localStorage.getItem('quizgame_web_best_STANDARD')
+        localStorage.getItem('rikeikentei_web_best_STANDARD')
       ) || 0;
 
     } catch (e) {

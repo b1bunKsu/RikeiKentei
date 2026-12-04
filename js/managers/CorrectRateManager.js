@@ -1,7 +1,7 @@
 class CorrectRateManager {
   constructor() {
-    this.api = 'https://quizgame-api.b1bunksu.workers.dev/correct-rate';
-    this.statsApi = 'https://quizgame-api.b1bunksu.workers.dev/question-stats';
+    this.api = 'https://rikeikentei-api.b1bunksu.workers.dev/correct-rate';
+    this.statsApi = 'https://rikeikentei-api.b1bunksu.workers.dev/question-stats';
     this.stats = null;
     this.sequence = 0;
     this.snapshot = null;

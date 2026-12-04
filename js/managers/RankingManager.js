@@ -1,7 +1,7 @@
 class RankingManager {
-  static api = 'https://quizgame-api.b1bunksu.workers.dev/ranking';
+  static api = 'https://rikeikentei-api.b1bunksu.workers.dev/ranking';
   static getPlayerId() {
-    const key = 'quizgame_web_player_id';
+    const key = 'rikeikentei_web_player_id';
 
     let id = localStorage.getItem(key);
 

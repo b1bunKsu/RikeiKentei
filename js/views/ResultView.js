@@ -79,10 +79,10 @@ class ResultView {
     shareText(d) {
         const perfect = !d.challenge && d.questionCount > 0 && d.correctCount === d.questionCount;
         const url = "https://b1bunksu.github.io/QuizGame/";
-        return ['ノンジャンル検定に挑戦しました！', d.modeName,
+        return ['理系検定に挑戦しました！', d.modeName,
             `スコア：${d.score}点`,
             ...(d.challenge ? [] : [`ランク：${d.resultRank}`]),
             `正解数：${d.correctCount}${d.challenge ? '' : '/' + d.questionCount}問`,
-            ...(perfect ? ['全問正解達成！'] : []), '#ノンジャンル検定', url].join('\n');
+            ...(perfect ? ['全問正解達成！'] : []), '#理系検定', url].join('\n');
     }
 }

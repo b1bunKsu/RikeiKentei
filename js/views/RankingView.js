@@ -67,7 +67,7 @@ class RankingView {
   }
 
   draw() {
-    const ownId = localStorage.getItem('quizgame_web_player_id');
+    const ownId = localStorage.getItem('rikeikentei_web_player_id');
     const rows = this.rows.slice(this.page * this.pageSize, (this.page + 1) * this.pageSize);
     this.list.innerHTML = rows.length ? rows.map(row => {
       const perfect = row.perfect === true;
