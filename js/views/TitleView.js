@@ -10,7 +10,7 @@ class TitleView {
     this.container.innerHTML = `
     <div class="center title-screen screen-enter">
       <div class="title">理系検定</div>
-      <div class="subtitle">ジャンルを問わず様々な問題が出題されるクイズゲームです</div>
+      <div class="subtitle">理系学問に関する様々な問題が出題されるクイズゲームです</div>
 
       <input
         id="name"
@@ -22,8 +22,6 @@ class TitleView {
 
       <div class="btns mode-buttons">
         ${this.createButton('スタンダード', 'standard')}
-        ${this.createButton('ハイスピード', 'highspeed')}
-        ${this.createButton('100問チャレンジ', 'hundred')}
       </div>
       
       <div class="title-secondary-buttons">
