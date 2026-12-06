@@ -4,7 +4,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-    <title>理系検定</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="page.css">
     <link rel="icon" type="image/png" href="./favicon.png">
@@ -55,7 +54,6 @@
             font-variant-numeric: tabular-nums;
         }
     </style>
-    <meta name="robots" content="noindex, nofollow">
 </head>
 
 <body class="portal-page">
@@ -105,6 +103,15 @@
             </div>
         </div>
         <div class="portal-gamefoot"><span>PC・スマートフォン対応</span></div>
+        <section class="portal-section portal-share" aria-label="ゲームの共有">
+            <p class="portal-kicker">SHARE</p>
+            <div class="share-buttons">
+                <button type="button" id="share-native" class="share-button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.7 10.5L15.3 6.5M8.7 13.5L15.3 17.5"/></svg>シェアする</button>
+                <button type="button" id="share-x" class="share-button"><span aria-hidden="true">𝕏</span> Xでシェア</button>
+                <button type="button" id="share-copy" class="share-button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7 0l4-4a5 5 0 0 0-7-7l-2 2M14 11a5 5 0 0 0-7 0l-4 4a5 5 0 0 0 7 7l2-2"/></svg><span id="share-copy-label">URLをコピー</span></button>
+            </div>
+            <p id="share-status" class="share-status" aria-live="polite"></p>
+        </section>
         <section class="portal-section" id="controls">
             <p class="portal-kicker">KEYBOARD</p>
             <h2>キーボード操作</h2>
@@ -179,6 +186,7 @@
     <script defer src="js/views/TutorialView.js"></script>
     <script defer src="js/managers/TutorialManager.js"></script>
     <script defer src="js/main.js"></script>
+    <script defer src="js/share.js"></script>
 </body>
 
 </html>
