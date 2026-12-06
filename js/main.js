@@ -171,7 +171,8 @@ const FILES = [
   'rensou.json',
   'effect.json',
   'polyhedron.json',
-  'image_touch.json'
+  'image_touch.json',
+  'bingo.json'
 ];
 
 
@@ -491,6 +492,7 @@ async function loadSupportedQuestions() {
         validEffect(q) ||
         validPolyhedron(q) ||
         validImageTouch(q) ||
+        BingoQuestion.isValid(q) ||
 
         (
           ['NUMBER', 'KANA', 'KATAKANA'].includes(q.type) &&
@@ -1386,7 +1388,7 @@ function answer(value) {
         : q.type === 'LINE_MATCHING'
           ? value === true
 
-          : q.type === 'IMAGE_TOUCH'
+          : q.type === 'IMAGE_TOUCH' || q.type === 'BINGO'
             ? value === true
 
             : q.type === 'GROUP'
