@@ -5157,7 +5157,7 @@ body {
 .quiz-shell .fx-bingo-grid {
     display: grid;
 
-    grid-template-columns: repeat(3, 200px);
+    grid-template-columns: repeat(3, 360px);
     grid-template-rows: repeat(3, 72px);
 
     gap: 8px;
