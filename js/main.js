@@ -1034,7 +1034,7 @@ function startQuestionWipe() {
     // 問題文を表示し終えたら半透明にする
     if (
       ['EFFECT', 'POLYHEDRON'].includes(q.type) ||
-      q.imagePath
+      (q.imagePath && q.type !== 'IMAGE_TOUCH')
     ) {
 
       await animate(question, [
