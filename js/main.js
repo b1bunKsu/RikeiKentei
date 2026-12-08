@@ -1030,9 +1030,12 @@ function startQuestionWipe() {
     if (cancelled) return;
 
 
-    // EFFECT / POLYHEDRON限定
+    // EFFECT / POLYHEDRON / 画像付き問題
     // 問題文を表示し終えたら半透明にする
-    if (['EFFECT', 'POLYHEDRON'].includes(q.type)) {
+    if (
+      ['EFFECT', 'POLYHEDRON'].includes(q.type) ||
+      q.imagePath
+    ) {
 
       await animate(question, [
         { opacity: 1 },
@@ -1130,7 +1133,10 @@ function showQuestion() {
     questionCaption: GameModeManager.current.questionCaption(),
     playerCaption: gameExtension.playerCaption?.() ?? GameModeManager.current.playerCaption(),
     playerScore: GameModeManager.current.playerScore(),
-    progress: !gameExtension.isPractice?.() && GameModeManager.current.showProgress ? progressMarkup() : null
+    progress: !gameExtension.isPractice?.() && GameModeManager.current.showProgress ? progressMarkup() : null,
+    imagePath: q.imagePath
+      ? new URL(q.imagePath, TutorialManager.active && q.type === 'IMAGE_TOUCH' ? document.baseURI : BASE).href
+      : null,
   });
 
   if (TutorialManager.active) new TutorialView(app).instruction(q);
@@ -1194,6 +1200,12 @@ function showQuestion() {
 
       if (!ui.isConnected || state.activeQuestion !== questionInstance || state.locked) return;
     }
+
+    // ========================================
+    // 問題画像を表示
+    // ========================================
+
+    new QuestionView(app).showBackgroundImage();
 
     // ========================================
     // 問題文ワイプ開始
